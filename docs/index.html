@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Test a fine-tuned MiniLM model on six fashion support intents. See live cosine similarities, benchmark results and failures. A browser experiment by Ankush Singh.">
+  <meta name="theme-color" content="#131511">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>FitRoute · Fashion support intent classifier by Ankush Singh</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header>
+    <a href="./" class="brand">FitRoute<span>.</span></a>
+    <nav><a href="https://github.com/ankushsingh21123-blip/fitroute/blob/main/PAPER.md">Research note</a>
+      <a href="https://github.com/ankushsingh21123-blip/fitroute">GitHub ↗</a></nav>
+  </header>
+  <main>
+    <section class="intro">
+      <p class="eyebrow">01 / Browser experiment</p>
+      <h1>Where should this<br>message <em>go?</em></h1>
+      <p>Write a short fashion support request. A fine-tuned MiniLM model compares it with six common reasons to contact a shop.</p>
+    </section>
+    <div class="workbench">
+      <section>
+        <form>
+          <label for="message" class="eyebrow">Customer message</label>
+          <textarea id="message" rows="3" maxlength="240" required spellcheck="false" autocomplete="off">Can I try the jacket at home before I decide?</textarea>
+          <div class="examples" aria-label="Examples">
+            <button type="button">Home trial</button>
+            <button type="button">Exchange</button>
+            <button type="button">Tricky wording</button>
+          </div>
+          <button id="run" type="submit" disabled>Run model <span>→</span></button>
+          <p class="fine" id="status" role="status">JavaScript and WebAssembly are required.</p>
+        </form>
+      </section>
+      <section aria-label="Predictions" class="out">
+        <div class="eyebrow">Closest intent</div>
+        <h2 id="prediction" aria-live="polite">Waiting for input</h2>
+        <div id="scores"></div>
+        <p class="fine">Bars show cosine similarity to each intent, from −1 to +1. A higher score means a closer match. Even unrelated text gets a label.</p>
+      </section>
+    </div>
+    <section class="result">
+      <p class="eyebrow">02 / Held-out wording and products</p>
+      <h2>What changes when customers rephrase?</h2>
+      <p>On 576 synthetic requests with new wording and products, the full-precision model routed 434 correctly. It got 565 right when only the products changed. The smaller browser model can give different answers.</p>
+      <p><a href="https://github.com/ankushsingh21123-blip/fitroute/blob/main/PAPER.md">Read the comparisons and failure cases ↗</a></p>
+    </section>
+  </main>
+  <footer><a href="https://github.com/ankushsingh21123-blip">Ankush Singh</a><span>MiniLM / ONNX Runtime Web</span></footer>
+</body>
+</html>

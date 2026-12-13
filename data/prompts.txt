@@ -1,0 +1,161 @@
+[availability]
+Is the {item} in stock at a shop nearby?
+Do you have this {item} in medium?
+Which stores still have the {item} today?
+Can you check availability for the {item}?
+Any {item} left in my size?
+Is the {item} sold out everywhere?
+Do you stock the {item} around HSR?
+Can I find the {item} on the shelf right now?
+Is the {item} available in small?
+Is there a {item} in the store near college?
+Do any outlets carry this {item} in black?
+Check if there's a {item} left in Indiranagar.
+---
+Where can I buy the {item} near me?
+Did the shop run out of the {item}?
+Does the branch here have a {item} I can buy?
+Anybody selling the {item} in Koramangala?
+Has the {item} come back in stock yet?
+Can I get the last {item} in a large?
+Looking for a shop that has this {item} today.
+I want the {item}. Is it still on the rack?
+Does your local collection include a {item} in blue?
+Can someone confirm the store has the {item} before I pay?
+Is a size S {item} ready for purchase at Whitefield?
+Where is there a {item} available to buy this evening?
+
+[home_trial]
+Can I try the {item} on at home before paying?
+How long do I get to try on the {item}?
+Is there a trial fee for the {item}?
+Can I check the fit of the {item} at my door?
+Will the rider wait while I try the {item} on?
+Do you offer home trials for this {item}?
+Can I wear the {item} for a minute before deciding?
+How does try before you buy work for the {item}?
+Can I see if the {item} fits before keeping it?
+Is the {item} part of the doorstep trial?
+Do I pay to try the {item} on?
+What's the try-on window for the {item}?
+---
+Can I put the {item} on before I commit?
+Do I get ten minutes with the {item} to decide?
+Is trying the {item} at my flat an option?
+Can I decide about the {item} while the courier is here?
+Could I see the {item} on me before buying it?
+Do I have to buy the {item} to check how it looks on me?
+How much time do I have to test the fit of the {item}?
+Is there a charge to see how this {item} looks on?
+Can I give the {item} straight back at the door if it looks bad?
+Can I check the size of the {item} on myself first?
+Would they let me slip the {item} on at my place?
+Can I make up my mind about the {item} after trying it?
+
+[delivery_status]
+Where is the {item} I ordered?
+Track my {item} delivery please.
+Has the rider picked up my {item} yet?
+When will my {item} arrive?
+How far away is the driver with my {item}?
+My {item} is late. What's the ETA?
+Has my {item} been dispatched?
+The {item} still hasn't been delivered.
+Is the {item} I bought on the way?
+What's the order status for my {item}?
+I need a tracking link for my {item}.
+What time is the {item} getting here?
+---
+Is my {item} anywhere close to my place?
+I ordered a {item} an hour ago and I'm still waiting.
+Has the courier left the shop with my {item}?
+Can I see my {item} moving on a map?
+Will my {item} reach me before the party starts?
+How much longer for the {item} I just bought?
+Why hasn't my {item} turned up?
+Is my {item} stuck in traffic?
+Nobody has brought the {item} I paid for earlier.
+Was my {item} sent out this morning?
+Who is bringing me my {item} and when?
+The app says my {item} is at my door but I can't find it.
+
+[exchange]
+I need to exchange my {item} for a bigger one.
+Can I swap the {item} for a different colour?
+The {item} is too tight. Send a size up.
+Can you replace my {item} with a small?
+I want the same {item} in another size instead.
+How can I exchange this {item}?
+I got a damaged {item} and need a replacement.
+Please swap my {item} for the red version.
+Can you trade this {item} for the next size down?
+Is there a size exchange option for the {item}?
+Can I get a new {item} in place of this one?
+I'd like to switch my {item} to large.
+---
+Can I give you my {item} and get the green one?
+This {item} doesn't fit. I need the next size.
+I'd like to change my {item} from M to L.
+I bought a black {item} but I prefer the white one instead.
+There is a tear in my {item}. Please send another.
+Can I have a smaller {item} than the one that arrived?
+Could I get a fresh piece for this stained {item}?
+I want to switch the size of the {item} I received.
+Can we trade my {item} for a medium?
+The {item} came in blue. I need you to bring me black instead.
+How do I exchange the {item} without buying it again?
+This {item} is loose. Could I get one size down?
+
+[return_pickup]
+Please arrange a return pickup for my {item}.
+Can I send the {item} I bought back?
+I want to return my {item} tomorrow.
+Who can collect my unwanted {item}?
+How do I start a return for the {item}?
+I don't want to keep this {item}. Come pick it up.
+Can I drop off my {item} for a return?
+Please book a courier to take the {item} back.
+I need to reschedule the pickup of my returned {item}.
+What's the return period for the {item}?
+How do I give this {item} back to the store?
+Can someone pick up the {item} I no longer need?
+---
+The {item} isn't for me. Can you take it away?
+I'd like to undo this purchase and hand the {item} back.
+How many days after buying the {item} can I send it back?
+Nobody came to collect the {item} I rejected yesterday.
+Can I bring my unwanted {item} to the shop myself?
+I'd like to return my {item}. Where do I leave it?
+The {item} arrived yesterday and I want it taken back.
+Can you get the {item} from my office? I don't want it now.
+I changed my mind after delivery. Please take the {item} back.
+Can the person collecting my rejected {item} come later?
+Will you take the {item} off my hands if the tag is still on?
+Where is the button to send this {item} back?
+
+[refund_status]
+Where is my refund for the {item}?
+The money for the {item} hasn't come back yet.
+When will my bank get the refund for the {item}?
+Is the refund for my {item} processed?
+I still haven't been credited for my returned {item}.
+Track my {item} refund please.
+Why is my {item} refund pending?
+Did you reverse the payment for the {item}?
+How long before the money for my {item} reaches me?
+The refund for my {item} is late.
+Was I paid back for the {item} yet?
+Check the refund status for my cancelled {item}.
+---
+The shop got the {item} back but my balance hasn't changed.
+Has the amount for the {item} been sent to my account?
+I returned my {item} last week. Where's my money?
+When can I expect to be reimbursed for my {item}?
+My statement shows no credit for the {item} I sent back.
+The {item} was collected. How much longer for the payment reversal?
+Can you confirm that the refund on my {item} went through?
+I'm still out of pocket after cancelling that {item}.
+How many days till I see the {item} amount on my card again?
+I already returned my {item}. Why hasn't my bank received anything?
+Will I get the money back for my cancelled {item} today?
+My UPI app doesn't show the refund for the {item} yet.

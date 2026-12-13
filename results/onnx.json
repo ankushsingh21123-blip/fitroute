@@ -1,0 +1,22 @@
+{
+  "bytes": 17378124,
+  "sha256": "80bc36ffcb66528057a4fd12ee7a07a0d6419064576720470430ae7e721ceda8",
+  "runtime": "onnxruntime 1.23.2 CPU",
+  "scores": {
+    "new_item": {
+      "n": 576,
+      "correct": 567,
+      "agreement_with_fp32": 572
+    },
+    "new_wording": {
+      "n": 576,
+      "correct": 431,
+      "agreement_with_fp32": 539
+    },
+    "both_new": {
+      "n": 576,
+      "correct": 436,
+      "agreement_with_fp32": 530
+    }
+  }
+}
