@@ -27,7 +27,21 @@ A prototype for classifying one short English clothing support message. The clas
 | `results/metrics.json` | Full-precision per-seed metrics and uncertainty estimates. |
 | `results/onnx.json` | Fixed-shape quantized model comparison on ONNX Runtime CPU. |
 
-### Python example
+### Offline inference
+
+Download the full repository, including the ONNX file under `docs/`. In Python 3.12, use the following commands from the extracted directory.
+
+```sh
+python -m pip install -r requirements-offline.txt
+python offline.py "Can I try the denim coat in my apartment before I pay?"
+python offline.py --check
+```
+
+This path uses the bundled vocabulary and CPU graph. After installing dependencies you can disconnect from the network. The first command that runs the model should predict `home_trial`. The check reruns all 1,728 held-out examples. A separate spot check about reimbursement for a linen overshirt incorrectly returned `exchange`. Keep human review for ambiguous questions.
+
+FitRoute uses a custom centroid classifier. The partial weights require the loader below and cannot be loaded directly with `AutoModelForSequenceClassification`. The ONNX file already contains the full inference graph.
+
+### Full-precision Python example
 
 From a local copy of the repository, install the dependencies in `requirements.txt`, then run the following.
 

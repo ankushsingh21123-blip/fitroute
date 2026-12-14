@@ -20,7 +20,21 @@ Changing a product name while leaving the rest of the request intact makes the l
 
 On the last split, the released checkpoint reached 75.35% accuracy and 0.752 macro-F1. A second fine-tuning method was competitive. [All seeds, control conditions and intervals](PAPER.md#results) are included. These are closed-set, synthetic results. No customer conversations were used.
 
-## Run locally
+## Run offline on CPU
+
+The repository includes the quantized model and tokenizer. Install the small inference environment with Python 3.12. Once the packages are installed, both commands below work without network access or a Hugging Face account.
+
+```sh
+python -m pip install -r requirements-offline.txt
+python offline.py "Can I try the denim coat in my apartment before I pay?"
+python offline.py --check
+```
+
+The first example returns `home_trial`. The second command replays all 1,728 held-out requests and compares the number of correct predictions on each split with [the CPU reference](results/onnx.json). The reference counts are 567, 431 and 436 out of 576. Quantization can change individual predictions.
+
+One failure from a separate manual check was “Where is the reimbursement for my linen overshirt?” The CPU model returned `exchange`, although the customer is asking about a refund. This example is outside the benchmark. A cosine score is a similarity measure and the model always chooses one of six labels. Keep a person in control of any refund decision.
+
+## Run the full-precision model
 
 Use Python 3.12 and a virtual environment. The first run downloads the [pinned MiniLM base](https://huggingface.co/sentence-transformers/paraphrase-MiniLM-L3-v2/tree/4ca70771034acceecb2e72475f72050fcdde4ddc). The tuned final transformer block and class centers ship in [one 7.1 MB file](model/fitroute.safetensors).
 
