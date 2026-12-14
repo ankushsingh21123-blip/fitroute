@@ -27,7 +27,8 @@ class Router:
                 raise ValueError("The ONNX file does not match the release digest.")
         if hashlib.sha256(vocab.read_bytes().replace(b"\r\n", b"\n")).hexdigest() != VOCAB_SHA:
             raise ValueError("The tokenizer vocabulary does not match the release.")
-        self.tokenizer = BertWordPieceTokenizer(str(vocab), lowercase=True)
+        words = vocab.read_text(encoding="utf-8").splitlines()
+        self.tokenizer = BertWordPieceTokenizer({word: i for i, word in enumerate(words)}, lowercase=True)
         self.tokenizer.enable_truncation(max_length=48)
         self.tokenizer.enable_padding(length=48)
         settings = ort.SessionOptions()
